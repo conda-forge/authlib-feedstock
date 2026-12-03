@@ -51,6 +51,7 @@ tests:
         - django
         - flask-sqlalchemy
         - httpx <1
+        - httpx2 >=2.0
         - pytest-asyncio
         - pytest-django
         - pytest-env
