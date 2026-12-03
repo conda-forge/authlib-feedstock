@@ -52,6 +52,8 @@ tests:
         - django >=3.2.9
         - flask >=3.0
         - flask-sqlalchemy >=3.0.2
+        # not in upstream's test dependencies, but test_compat.py imports it
+        # to test the deprecated fallback from httpx2 to httpx
         - httpx
         - httpx2 >=2.0
         - pycryptodomex >=3.10,<4
