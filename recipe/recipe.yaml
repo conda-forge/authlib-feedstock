@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.9.11"
+  version: "1.9.12"
 
 package:
   name: authlib
@@ -11,10 +11,10 @@ package:
 source:
   - target_directory: dist
     url: https://pypi.org/packages/source/a/authlib/authlib-${{ version }}.tar.gz
-    sha256: be5949a75d1b6c561098f2d4c79bba58ccfd162efdf94848331378c75de99636
+    sha256: b963a6dec9d0412ec1566432083d2772c7b06e6fc617192043381a031386b44e
   - target_directory: src
     url: https://github.com/authlib/authlib/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 3cd15e59d3328a9134f84f825a61d2d2768be61ee681479c805c3bcad0fce5c5
+    sha256: 3d9600df3b06ebd11ab7f75c543bb3dae2a1ce7ff19f4449ece2b3b219f5a83c
 
 build:
   number: 0
