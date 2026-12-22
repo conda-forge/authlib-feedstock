@@ -27,12 +27,13 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools
-    - wheel
+    - setuptools >=77
   run:
     - python >=${{ python_min }}
     - cryptography >=45.0.1
     - joserfc >=1.6.8
+    # only needed on python <3.13
+    - typing_extensions >=4.12
 
 tests:
   - python:
